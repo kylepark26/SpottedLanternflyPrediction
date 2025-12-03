@@ -1,0 +1,34 @@
+{
+  "2020": [
+    "Jefferson",
+    "Belmont",
+    "Columbiana"
+  ],
+  "2021": [
+    "Harrison",
+    "Tuscarawas",
+    "Summit"
+  ],
+  "2022": [
+    "Cuyahoga",
+    "Licking"
+  ],
+  "2023": [
+    "Franklin",
+    "Delaware",
+    "Fairfield"
+  ],
+  "2024": [
+    "Union",
+    "Madison",
+    "Pickaway",
+    "Montgomery"
+  ],
+  "2025": [
+    "Hamilton",
+    "Lucas"
+  ],
+  "2026": [
+    "All remaining counties"
+  ]
+}
